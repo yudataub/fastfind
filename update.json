@@ -1,0 +1,10 @@
+{
+ "version": "1.2.0",
+ "exe": "https://github.com/yudataub/kol-apps/releases/download/fastfind/FastFind.exe",
+ "sha256": "0bc76c9675f23bb6c29e75bf929465f2a5304b6619efebabdd6c0474ef3f67ba",
+ "notes": "מעבר למנגנון העדכונים המשותף של האפליקציות",
+ "blocked": false,
+ "block_id": "",
+ "message": "",
+ "codes": []
+}
